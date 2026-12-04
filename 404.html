@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Halaman yang Anda cari tidak ditemukan." />
+  <title>Halaman Tidak Ditemukan — Jelajah Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      color-scheme: light;
+      --bg-cream: #F7F2E8;
+      --forest-dark: #173F35;
+      --forest-muted: #59655D;
+      --terracotta: #E7793B;
+      --terracotta-hover: #D4662A;
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--forest-dark);
+      background: var(--bg-cream);
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(ellipse at 50% 0%, rgba(231, 121, 59, 0.1), transparent 55%),
+        var(--bg-cream);
+    }
+
+    main {
+      width: min(100%, 560px);
+      text-align: center;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 48px;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .brand svg {
+      width: 42px;
+      height: 24px;
+    }
+
+    .error-code {
+      margin: 0;
+      color: var(--terracotta);
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(6rem, 24vw, 10rem);
+      font-weight: 800;
+      line-height: 0.95;
+      letter-spacing: -0.07em;
+    }
+
+    h1 {
+      margin: 24px 0 12px;
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.75rem, 6vw, 2.5rem);
+      line-height: 1.2;
+    }
+
+    .message {
+      margin: 0 auto 30px;
+      max-width: 420px;
+      color: var(--forest-muted);
+      font-size: 1rem;
+      line-height: 1.7;
+    }
+
+    .home-link {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 24px;
+      border-radius: 999px;
+      background: var(--terracotta);
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 700;
+      transition: background-color 180ms ease, transform 180ms ease;
+    }
+
+    .home-link:hover {
+      transform: translateY(-2px);
+      background: var(--terracotta-hover);
+    }
+
+    .home-link:focus-visible {
+      outline: 3px solid var(--forest-dark);
+      outline-offset: 4px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="brand" href="index.html" aria-label="Jelajah Nusantara — Beranda">
+      <svg viewBox="0 0 88 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M4 42L27 8L46 36" stroke="#173F35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M22 42L37 21L51 42" stroke="#173F35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M43 32L57 14L84 42" stroke="#173F35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+      <span>Jelajah Nusantara</span>
+    </a>
+    <p class="error-code" aria-hidden="true">404</p>
+    <h1>Halaman tidak ditemukan</h1>
+    <p class="message">Sepertinya halaman yang Anda cari tersesat dalam perjalanan. Mari kembali dan mulai menjelajah lagi.</p>
+    <a class="home-link" href="index.html">
+      <span aria-hidden="true">&larr;</span>
+      Kembali ke beranda
+    </a>
+  </main>
+</body>
+</html>
