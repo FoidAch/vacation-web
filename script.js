@@ -505,8 +505,10 @@ function initSearchAndFilters() {
   if (quickForm) {
     quickForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      syncSearchInputs(quickInput.value);
-      document.getElementById('destinasi')?.scrollIntoView({ behavior: 'smooth' });
+      const query = quickInput.value.trim();
+      window.location.href = query
+        ? `destinasi.html?search=${encodeURIComponent(query)}`
+        : 'destinasi.html';
     });
   }
 
@@ -555,6 +557,11 @@ function initSearchAndFilters() {
       renderCatalog();
       document.getElementById('destinasi')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
+  }
+
+  const initialSearch = new URLSearchParams(window.location.search).get('search');
+  if (initialSearch) {
+    syncSearchInputs(initialSearch);
   }
 }
 

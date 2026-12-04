@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jelajah Nusantara - Tentang Kami</title>
+  <meta
+    name="description"
+    content="Kenali Jelajah Nusantara dan semangat kami merangkai kisah autentik di setiap sudut kepulauan Indonesia."
+  />
+
+  <!-- Google Fonts: Editorial Serif & Humanist Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="Jelajah Nusantara Beranda">
+        <svg class="brand-mountain-icon" viewBox="0 0 88 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 42L27 8L46 36" stroke="#173F35" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M22 42L37 21L51 42" stroke="#173F35" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M43 32L57 14L84 42" stroke="#173F35" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span class="brand-wordmark">
+          <span>Jelajah</span>
+          <span>Nusantara</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi Utama">
+        <a href="index.html" class="nav-link" data-nav="beranda">Beranda</a>
+        <a href="destinasi.html" class="nav-link" data-nav="destinasi">Destinasi</a>
+        <a href="tentang.html" class="nav-link active" data-nav="tentang">Tentang</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="saved-badge-btn"
+          id="openSavedBtn"
+          aria-label="Destinasi Tersimpan"
+          title="Rencana Perjalanan Tersimpan"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+          </svg>
+          <span class="saved-count" id="savedCountBadge">0</span>
+        </button>
+
+        <button type="button" class="btn btn-terracotta header-cta" data-open-planner>
+          Hubungi kami
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer">
+      <a href="index.html" class="mobile-nav-link" data-nav="beranda">Beranda</a>
+      <a href="destinasi.html" class="mobile-nav-link" data-nav="destinasi">Destinasi</a>
+      <a href="tentang.html" class="mobile-nav-link active" data-nav="tentang">Tentang</a>
+      <button type="button" class="btn btn-terracotta mobile-drawer-cta" data-open-planner>
+        Hubungi kami
+      </button>
+    </div>
+  </header>
+  <main>
+    <!-- =========================================================
+         SECTION 4: TENTANG & SECOND CTA BANNER
+    ========================================================== -->
+    <section class="about-editorial-section" id="tentang" data-section="tentang">
+      <div class="container">
+        <div class="about-grid reveal-up">
+          <div class="about-story-col">
+            <span class="editorial-eyebrow">Tentang Jelajah Nusantara</span>
+            <h2 class="about-serif-heading">
+              Merangkai kisah autentik di setiap sudut kepulauan.
+            </h2>
+            <p class="about-body-text">
+              Kami percaya setiap perjalanan bukan sekadar berpindah koordinat, melainkan ruang untuk menyelami kearifan lokal, lanskap purba, dan kehangatan masyarakat dari ujung barat Sumatra hingga timur Papua.
+            </p>
+            <div class="about-metrics-row">
+              <div class="metric-item">
+                <span class="metric-number">17.000+</span>
+                <span class="metric-label">Pulau Terbentang</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-number">38</span>
+                <span class="metric-label">Provinsi Nusantara</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-number">100%</span>
+                <span class="metric-label">Kurasi Autentik</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-visual-col">
+            <div class="about-image-frame" data-parallax-speed="-0.06">
+              <img
+                src="assets/img/labuan-bajo.png"
+                alt="Lanskap Labuan Bajo dan Taman Nasional Komodo"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Dark Forest Green CTA Card #2 (From Destinasi.png Frame) -->
+        <div class="cta-banner-dark cta-banner-compact reveal-up">
+          <div class="cta-banner-copy">
+            <h3 class="cta-banner-title">Perjalanan yang berkesan dimulai di sini.</h3>
+            <p class="cta-banner-subtitle">
+              Sudah punya tujuan? Mari rencanakan langkah berikutnya.
+            </p>
+          </div>
+
+          <button type="button" class="btn btn-cream-pill magnetic-btn" data-open-planner>
+            <span>Hubungi kami</span>
+            <svg viewBox="0 0 24 14" fill="none">
+              <path d="M1 7H22M22 7L16.5 1.5M22 7L16.5 12.5" stroke="#1A3C30" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <p class="pre-footer-tagline reveal-up">Kenali negerinya. Temukan ceritamu.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER (From footer & contact.png Frame)
+  ========================================================== -->
+  <footer class="site-footer">
+    <!-- Upper Cream Brand Showcase -->
+    <div class="footer-brand-showcase">
+      <div class="container">
+        <div class="footer-large-lockup reveal-up">
+          <svg
+            class="footer-large-mountain"
+            viewBox="0 0 180 94"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path d="M8 86L56 16L96 74" stroke="#173F35" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M44 86L75 43L104 86" stroke="#173F35" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M88 66L116 30L172 86" stroke="#173F35" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <div class="footer-large-wordmark">
+            <span>Jelajah</span>
+            <span>Nusantara</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lower Solid #1A3C30 Footer Bar -->
+    <div class="footer-bottom-bar">
+      <div class="container footer-bottom-grid">
+        <div class="footer-col-brand">
+          <span class="footer-bar-title">Jelajah Nusantara</span>
+        </div>
+
+        <div class="footer-col-copyright">
+          <p>&copy; bebas hak cipta 2026</p>
+        </div>
+
+        <div class="footer-col-contact">
+          <a href="tel:09894089" class="footer-contact-link">hubungi 09894089</a>
+          <a href="mailto:jdas@gmail.com" class="footer-contact-link">email: jdas@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL 1: DESTINATION DETAIL DRAWER / MODAL
+  ========================================================== -->
+  <div class="modal-backdrop" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="modalDestTitle" hidden>
+    <div class="modal-card detail-modal-card">
+      <button type="button" class="modal-close-btn" id="closeDetailModal" aria-label="Tutup detail destinasi">
+        &times;
+      </button>
+
+      <div class="detail-modal-hero">
+        <img id="modalDestImage" src="" alt="" />
+        <span class="detail-modal-badge" id="modalDestCategory"></span>
+      </div>
+
+      <div class="detail-modal-content">
+        <div class="detail-modal-top">
+          <div>
+            <h3 id="modalDestTitle" class="detail-modal-title"></h3>
+            <p id="modalDestRegion" class="detail-modal-region"></p>
+          </div>
+          <button type="button" class="btn-save-toggle" id="modalSaveToggle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+            </svg>
+            <span id="modalSaveText">Simpan Rute</span>
+          </button>
+        </div>
+
+        <p id="modalDestFullDesc" class="detail-modal-desc"></p>
+
+        <div class="detail-meta-grid">
+          <div class="detail-meta-box">
+            <span class="meta-box-label">Waktu Terbaik</span>
+            <strong id="modalDestSeason"></strong>
+          </div>
+          <div class="detail-meta-box">
+            <span class="meta-box-label">Durasi Ideal</span>
+            <strong id="modalDestDuration"></strong>
+          </div>
+          <div class="detail-meta-box">
+            <span class="meta-box-label">Aktivitas Utama</span>
+            <strong id="modalDestHighlight"></strong>
+          </div>
+        </div>
+
+        <div class="detail-modal-footer">
+          <button type="button" class="btn btn-terracotta btn-pill-arrow" id="planThisDestBtn">
+            <span>Rencanakan ke Sini</span>
+            <svg class="arrow-icon" viewBox="0 0 28 16" fill="none">
+              <path d="M1 8H26M26 8L19.5 1.5M26 8L19.5 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL 2: INTERACTIVE TRIP PLANNER & CONTACT MODAL
+  ========================================================== -->
+  <div class="modal-backdrop" id="plannerModal" role="dialog" aria-modal="true" aria-labelledby="plannerModalTitle" hidden>
+    <div class="modal-card planner-modal-card">
+      <button type="button" class="modal-close-btn" id="closePlannerModal" aria-label="Tutup perencana perjalanan">
+        &times;
+      </button>
+
+      <div class="planner-header">
+        <span class="editorial-eyebrow">Konsultasi &amp; Rencana Perjalanan</span>
+        <h3 id="plannerModalTitle" class="planner-title">Mulai Perjalanan Nusantara Kamu</h3>
+        <p class="planner-subtitle">
+          Pilih destinasi impianmu atau hubungi tim kurator kami langsung melalui telepon <strong>09894089</strong> maupun email <strong>jdas@gmail.com</strong>.
+        </p>
+      </div>
+
+      <form id="tripPlannerForm" class="planner-form">
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="plannerName">Nama Lengkap</label>
+            <input type="text" id="plannerName" required placeholder="Contoh: Raka Pratama" />
+          </div>
+          <div class="form-group">
+            <label for="plannerEmail">Email / WhatsApp</label>
+            <input type="text" id="plannerEmail" required placeholder="nama@email.com / 0812..." />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="plannerDestination">Destinasi Utama</label>
+            <select id="plannerDestination"></select>
+          </div>
+          <div class="form-group">
+            <label for="plannerDate">Perkiraan Bulan Berangkat</label>
+            <input type="month" id="plannerDate" />
+          </div>
+        </div>
+
+        <div class="saved-chips-area" id="savedChipsContainer" hidden>
+          <span class="saved-chips-label">Destinasi Tersimpan Kamu:</span>
+          <div class="saved-chips-list" id="savedChipsList"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="plannerNotes">Catatan Preferensi Perjalanan</label>
+          <textarea
+            id="plannerNotes"
+            rows="3"
+            placeholder="Ceritakan gaya perjalanan yang kamu sukai (santai, petualangan alam, wisata budaya, keluarga)..."
+          ></textarea>
+        </div>
+
+        <div class="planner-actions">
+          <button type="submit" class="btn btn-terracotta btn-pill-arrow">
+            <span>Kirim Rencana Perjalanan</span>
+            <svg class="arrow-icon" viewBox="0 0 28 16" fill="none">
+              <path d="M1 8H26M26 8L19.5 1.5M26 8L19.5 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="planner-success-banner" id="plannerSuccessBanner" hidden>
+          <strong>Rencana perjalananmu berhasil dicatat!</strong>
+          <p>Tim Jelajah Nusantara akan segera menghubungimu, atau hubungi langsung <strong>09894089</strong> / <strong>jdas@gmail.com</strong>.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast-notification" id="toastNotification" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

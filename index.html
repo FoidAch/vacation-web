@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Jelajah Nusantara — Temukan Cerita di Setiap Perjalanan</title>
+  <title>Jelajah Nusantara - Beranda</title>
   <meta
     name="description"
-    content="Jelajahi keindahan Indonesia, dari Sabang sampai Merauke. Kurasi destinasi pantai, pegunungan, budaya, sejarah, dan danau terbaik di Nusantara."
+    content="Jelajahi keindahan Indonesia, dari Sabang sampai Merauke. Temukan inspirasi perjalanan dan destinasi pilihan Nusantara."
   />
 
   <!-- Google Fonts: Editorial Serif & Humanist Sans -->
@@ -25,12 +25,9 @@
     <div class="scroll-progress-bar" id="scrollProgressBar"></div>
   </div>
 
-  <!-- =========================================================
-       HEADER / NAVBAR (Sticky & Scroll-Spy)
-  ========================================================== -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
-      <a href="#beranda" class="brand-logo" aria-label="Jelajah Nusantara Beranda">
+      <a href="index.html" class="brand-logo" aria-label="Jelajah Nusantara Beranda">
         <svg class="brand-mountain-icon" viewBox="0 0 88 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M4 42L27 8L46 36" stroke="#173F35" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
           <path d="M22 42L37 21L51 42" stroke="#173F35" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
@@ -43,9 +40,9 @@
       </a>
 
       <nav class="main-nav" id="mainNav" aria-label="Navigasi Utama">
-        <a href="#beranda" class="nav-link active" data-nav="beranda">Beranda</a>
-        <a href="#destinasi" class="nav-link" data-nav="destinasi">Destinasi</a>
-        <a href="#tentang" class="nav-link" data-nav="tentang">Tentang</a>
+        <a href="index.html" class="nav-link active" data-nav="beranda">Beranda</a>
+        <a href="destinasi.html" class="nav-link" data-nav="destinasi">Destinasi</a>
+        <a href="tentang.html" class="nav-link" data-nav="tentang">Tentang</a>
       </nav>
 
       <div class="header-actions">
@@ -82,15 +79,14 @@
 
     <!-- Mobile Navigation Drawer -->
     <div class="mobile-nav-drawer" id="mobileNavDrawer">
-      <a href="#beranda" class="mobile-nav-link active" data-nav="beranda">Beranda</a>
-      <a href="#destinasi" class="mobile-nav-link" data-nav="destinasi">Destinasi</a>
-      <a href="#tentang" class="mobile-nav-link" data-nav="tentang">Tentang</a>
+      <a href="index.html" class="mobile-nav-link active" data-nav="beranda">Beranda</a>
+      <a href="destinasi.html" class="mobile-nav-link" data-nav="destinasi">Destinasi</a>
+      <a href="tentang.html" class="mobile-nav-link" data-nav="tentang">Tentang</a>
       <button type="button" class="btn btn-terracotta mobile-drawer-cta" data-open-planner>
         Hubungi kami
       </button>
     </div>
   </header>
-
   <main>
     <!-- =========================================================
          SECTION 1: BERANDA HERO (Multi-Layer Parallax + Cream Mask)
@@ -118,18 +114,17 @@
             Jelajahi keindahan Indonesia, dari Sabang sampai Merauke.
           </p>
           <div class="hero-cta-group reveal-up" style="--delay: 0.2s">
-            <a href="#destinasi" class="btn btn-terracotta btn-pill-arrow magnetic-btn">
+            <a href="destinasi.html" class="btn btn-terracotta btn-pill-arrow magnetic-btn">
               <span>Jelajahi Destinasi</span>
               <svg class="arrow-icon" viewBox="0 0 28 16" fill="none">
                 <path d="M1 8H26M26 8L19.5 1.5M26 8L19.5 14.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </a>
-            <a href="#tentang" class="link-underlined">Pelajari Lebih Lanjut</a>
+            <a href="tentang.html" class="link-underlined">Pelajari Lebih Lanjut</a>
           </div>
         </div>
       </div>
     </section>
-
     <!-- =========================================================
          SECTION 2: DESTINASI PILIHAN + STAGGERED PARALLAX + JELAJAH
     ========================================================== -->
@@ -310,174 +305,6 @@
             </svg>
           </button>
         </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         SECTION 3: DESTINASI CATALOG (From Destinasi.png Frame)
-    ========================================================== -->
-    <section class="catalog-section" id="destinasi" data-section="destinasi">
-      <!-- Secondary Hero Banner with Parallax -->
-      <div class="catalog-hero-banner">
-        <div class="catalog-hero-media" aria-hidden="true">
-          <div class="hero-parallax-layer" data-parallax-speed="0.22" data-parallax-scale="0.06">
-            <img
-              src="assets/img/destinasi-hero.png"
-              alt="Panorama Indonesia untuk halaman Destinasi Jelajah Nusantara"
-              class="hero-bg-image"
-            />
-          </div>
-          <div class="catalog-cream-mask"></div>
-        </div>
-
-        <div class="container catalog-hero-inner">
-          <div class="catalog-hero-copy reveal-up">
-            <p class="catalog-breadcrumb">Beranda&nbsp;&nbsp;/&nbsp;&nbsp;Destinasi</p>
-            <h2 class="catalog-hero-title">
-              Ke mana langkahmu<br />
-              berikutnya?
-            </h2>
-            <p class="catalog-hero-subtitle">
-              Dari pesisir hingga puncak, temukan sisi Indonesia yang ingin kamu kenal.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Search Bar + Category Filter Pills + Grid -->
-      <div class="container catalog-controls-container">
-        <!-- Wide Search Bar with Embedded Orange "Cari" Button -->
-        <form class="catalog-search-bar reveal-up" id="catalogSearchForm" role="search">
-          <svg class="catalog-search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <circle cx="11" cy="11" r="7.5" stroke="#173F35" stroke-width="2" />
-            <path d="M16.5 16.5L21.5 21.5" stroke="#173F35" stroke-width="2" stroke-linecap="round" />
-          </svg>
-          <input
-            type="text"
-            id="catalogSearchInput"
-            placeholder="Cari destinasi atau daerah yang ingin kamu kunjungi"
-            autocomplete="off"
-          />
-          <button
-            type="button"
-            class="clear-search-btn"
-            id="clearCatalogSearch"
-            aria-label="Hapus pencarian"
-            hidden
-          >
-            &times;
-          </button>
-          <button type="submit" class="btn btn-terracotta catalog-search-submit">
-            Cari
-          </button>
-        </form>
-
-        <!-- Category Filter Pills -->
-        <div class="category-pills-row reveal-up" role="tablist" aria-label="Filter kategori destinasi">
-          <button type="button" class="filter-pill active" data-category="all">
-            Semua destinasi
-          </button>
-          <button type="button" class="filter-pill" data-category="Pantai & laut">
-            Pantai &amp; laut
-          </button>
-          <button type="button" class="filter-pill" data-category="Pegunungan">
-            Pegunungan
-          </button>
-          <button type="button" class="filter-pill" data-category="Budaya & sejarah">
-            Budaya &amp; sejarah
-          </button>
-          <button type="button" class="filter-pill" data-category="Danau">
-            Danau
-          </button>
-        </div>
-
-        <!-- Catalog Header Row -->
-        <div class="catalog-list-header reveal-up">
-          <h3 class="catalog-list-title">Jelajahi Nusantara</h3>
-          <span class="catalog-list-meta" id="catalogMetaText">Pilihan dari barat hingga timur</span>
-        </div>
-
-        <!-- 3x2 Destination Cards Grid (Rendered Dynamically with Smooth Transitions) -->
-        <div class="catalog-cards-grid" id="catalogCardsGrid" aria-live="polite"></div>
-
-        <!-- Empty State (Shown when search yields 0 matches) -->
-        <div class="catalog-empty-state" id="catalogEmptyState" hidden>
-          <h4>Destinasi tidak ditemukan</h4>
-          <p>Coba kata kunci lain seperti <strong>Bali</strong>, <strong>Bromo</strong>, atau pilih kategori berbeda.</p>
-          <button type="button" class="btn btn-terracotta" id="resetFilterBtn">
-            Tampilkan Semua Destinasi
-          </button>
-        </div>
-
-        <!-- Pagination Controls (1 & 2 Dark Square Buttons) -->
-        <div class="catalog-pagination-row">
-          <div class="pagination-controls" id="paginationControls" aria-label="Navigasi halaman destinasi">
-            <button type="button" class="page-btn active" data-page="1" aria-current="page">1</button>
-            <button type="button" class="page-btn" data-page="2">2</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =========================================================
-         SECTION 4: TENTANG & SECOND CTA BANNER
-    ========================================================== -->
-    <section class="about-editorial-section" id="tentang" data-section="tentang">
-      <div class="container">
-        <div class="about-grid reveal-up">
-          <div class="about-story-col">
-            <span class="editorial-eyebrow">Tentang Jelajah Nusantara</span>
-            <h2 class="about-serif-heading">
-              Merangkai kisah autentik di setiap sudut kepulauan.
-            </h2>
-            <p class="about-body-text">
-              Kami percaya setiap perjalanan bukan sekadar berpindah koordinat, melainkan ruang untuk menyelami kearifan lokal, lanskap purba, dan kehangatan masyarakat dari ujung barat Sumatra hingga timur Papua.
-            </p>
-            <div class="about-metrics-row">
-              <div class="metric-item">
-                <span class="metric-number">17.000+</span>
-                <span class="metric-label">Pulau Terbentang</span>
-              </div>
-              <div class="metric-item">
-                <span class="metric-number">38</span>
-                <span class="metric-label">Provinsi Nusantara</span>
-              </div>
-              <div class="metric-item">
-                <span class="metric-number">100%</span>
-                <span class="metric-label">Kurasi Autentik</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="about-visual-col">
-            <div class="about-image-frame" data-parallax-speed="-0.06">
-              <img
-                src="assets/img/labuan-bajo.png"
-                alt="Lanskap Labuan Bajo dan Taman Nasional Komodo"
-                loading="lazy"
-              />
-            </div>
-          </div>
-        </div>
-
-        <!-- Dark Forest Green CTA Card #2 (From Destinasi.png Frame) -->
-        <div class="cta-banner-dark cta-banner-compact reveal-up">
-          <div class="cta-banner-copy">
-            <h3 class="cta-banner-title">Perjalanan yang berkesan dimulai di sini.</h3>
-            <p class="cta-banner-subtitle">
-              Sudah punya tujuan? Mari rencanakan langkah berikutnya.
-            </p>
-          </div>
-
-          <button type="button" class="btn btn-cream-pill magnetic-btn" data-open-planner>
-            <span>Hubungi kami</span>
-            <svg viewBox="0 0 24 14" fill="none">
-              <path d="M1 7H22M22 7L16.5 1.5M22 7L16.5 12.5" stroke="#1A3C30" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </button>
-        </div>
-
-        <p class="pre-footer-tagline reveal-up">Kenali negerinya. Temukan ceritamu.</p>
       </div>
     </section>
   </main>
